@@ -20,9 +20,9 @@ Moreover, because so many students do not have a significant engineering backgro
 
 ## Schedule
 
-| Date | Materials | Assignments |
+| Date and Topic | Materials | Assignments |
 |---|---|---|
-| 1/28 | | |
+| 1/28 Welcome | Slides: 01 Welcome to the Class | |
 
 ## Grading and Grading Policies
 
