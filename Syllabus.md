@@ -25,23 +25,24 @@ This is going to be a heavy projects class.
 Total Points: 1000
 
 * **Lab Work (650)** 
-** Programming Exercises (150):
-*** Escape Room (25)
-*** Escape Room with Sockets (25)
-*** Escape Room with Asyncio Protocols (25)
-*** Basic Web Server and Proxy (25) 
-*** Yield/Async exercise (25)
-*** Playground Conversion (25)
-** Reliable Delivery Protocol (300):
-** Milestone 1: Handshake (100)
-** Milestone 2: Delivery under ideal (no error) conditions (125)
-** Milestone 3: Delivery under error conditions (75)
-** Secure Delivery Protocol (200):
-** Milestone 1: Authentication and Key agreement (100)
-** Milestone 2: Confidentiality (100)
+
+    * Programming Exercises (150):
+        * Escape Room (25)
+        * Escape Room with Sockets (25)
+        * Escape Room with Asyncio Protocols (25)
+        * Basic Web Server and Proxy (25) 
+        * Yield/Async exercise (25)
+        * Playground Conversion (25)
+    * Reliable Delivery Protocol (300):
+        * Milestone 1: Handshake (100)
+        * Milestone 2: Delivery under ideal (no error) conditions (125)
+        * Milestone 3: Delivery under error conditions (75)
+    * Secure Delivery Protocol (200):
+        * Milestone 1: Authentication and Key agreement (100)
+        * Milestone 2: Confidentiality (100)
 * Communications (200)
-** PRFC Reliable (50)
-** PRFC Secure (150)
+    * PRFC Reliable (50)
+    * PRFC Secure (150)
 * Final Exam: Teaching (150)
 
 # Staff
