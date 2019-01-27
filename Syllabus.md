@@ -18,14 +18,46 @@ Instructor: The ISIS description is generic. Here is a more detailed description
 
 Moreover, because so many students do not have a significant engineering background, the first several weeks of the class will cover client-server programming using the Python language.
 
+# Grading and Grading Policies
+
+This is going to be a heavy projects class.
+
+Total Points: 1000
+
+* **Lab Work (650)** 
+** Programming Exercises (150):
+*** Escape Room (25)
+*** Escape Room with Sockets (25)
+*** Escape Room with Asyncio Protocols (25)
+*** Basic Web Server and Proxy (25) 
+*** Yield/Async exercise (25)
+*** Playground Conversion (25)
+** Reliable Delivery Protocol (300):
+** Milestone 1: Handshake (100)
+** Milestone 2: Delivery under ideal (no error) conditions (125)
+** Milestone 3: Delivery under error conditions (75)
+** Secure Delivery Protocol (200):
+** Milestone 1: Authentication and Key agreement (100)
+** Milestone 2: Confidentiality (100)
+* Communications (200)
+** PRFC Reliable (50)
+** PRFC Secure (150)
+* Final Exam: Teaching (150)
+
 # Staff
 
 ## Professor
-Seth James Nielson
-Email: sethjn@cs.jhu.edu
-Office: Malone 303, 410-497-7384
-Office hours: MW 1300-1500 and by appointment
+* Seth James Nielson
+* Email: sethjn@cs.jhu.edu
+* Office: Malone 303, 410-497-7384
+* Office hours: MW 1300-1500 and by appointment
 
 ## TA
 TBD
+
+# Materials
+
+There is no assigned textbook for this course. Throughout the course, you will read significant amounts of material from various online sources.
+
+In fact, you should get comfortable learning to use Google, or your favorite search engine, to learn about a topic. _A search engine is considered one of your textbooks._ For some assignments, we will give you specific readings. For others, you will have to learn something by finding your own sources.
 
