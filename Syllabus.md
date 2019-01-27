@@ -1,12 +1,12 @@
-**Syllabus
-Computer Science 601.444/644
-Network Security
-Spring 2019
-(3 credits)**
+# Syllabus
+* Computer Science 601.444/644
+* Network Security
+* Spring 2019
+* (3 credits)
 
 ***
 
-# Description
+## Description
 ISIS: This course focuses on communication security in computer systems and networks. The course is intended to provide students with an introduction to the field of network security. The course covers network security services such as authentication and access control, integrity and confidentiality of data, firewalls and related technologies, Web security and privacy. Course work involves implementing various security techniques. A course project is required.
 
 Instructor: The ISIS description is generic. Here is a more detailed description of what we will cover:
@@ -18,9 +18,15 @@ Instructor: The ISIS description is generic. Here is a more detailed description
 
 Moreover, because so many students do not have a significant engineering background, the first several weeks of the class will cover client-server programming using the Python language.
 
-# Grading and Grading Policies
+## Schedule
 
-This is going to be a heavy projects class.
+| Date | Materials | Assignments |
+|---|---|---|
+| 1/28 | | |
+
+## Grading and Grading Policies
+
+This is going to be a heavy projects class. 
 
 Total Points: 1000
 
@@ -43,9 +49,27 @@ Total Points: 1000
 * Communications (200)
     * PRFC Reliable (50)
     * PRFC Secure (150)
-* Final Exam: Teaching (150)
+* Tests (150)
+    * In-class quizzes (100)
+    * Final exam (50)
 
-# Staff
+A letter grade will be assigned according to this formula: 
+* 93% and above:  A
+* < 93%:  A-
+* < 90%:  B+
+* < 87%:  B
+* < 83%:  B-
+* < 80%:  C+
+* < 77%:  C
+* < 73%:  C-
+* < 70%:  D
+* < 60%:  E  
+
+## Materials
+
+There is no assigned textbook for this course. Throughout the course, you will read significant amounts of material from various online sources.
+
+In fact, you should get comfortable learning to use Google, or your favorite search engine, to learn about a topic. _A search engine is considered one of your textbooks._ For some assignments, we will give you specific readings. For others, you will have to learn something by finding your own sources.
 
 ## Professor
 * Seth James Nielson
@@ -55,10 +79,3 @@ Total Points: 1000
 
 ## TA
 TBD
-
-# Materials
-
-There is no assigned textbook for this course. Throughout the course, you will read significant amounts of material from various online sources.
-
-In fact, you should get comfortable learning to use Google, or your favorite search engine, to learn about a topic. _A search engine is considered one of your textbooks._ For some assignments, we will give you specific readings. For others, you will have to learn something by finding your own sources.
-
