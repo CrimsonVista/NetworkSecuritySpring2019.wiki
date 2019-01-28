@@ -22,7 +22,7 @@ Moreover, because so many students do not have a significant engineering backgro
 
 | Date and Topic | Classroom | Assignments |
 |---|---|---|
-| 1/28 - Welcome | Slides: 01 Welcome to the Class | Read: Intro to Python3 |
+| 1/28 - Welcome | Slides: 01 Welcome to the Class | Read: [[Intro to Python3|Readings]] |
 | 1/30 - Python3 | In-Class Escape Room Exercises | Exercise: Escape Room |
 | | | Read: Intro to Sockets in Python |
 | 2/4 - Sockets, TCP/IP | Slides: 02 Client-Server Architecture | DUE: Escape Room |
@@ -43,13 +43,13 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Exercise: Playground Conversion |
 | | | Help Section: Setting-up Playground |
 | 2/25 - Me Inc | In-class activity: Form Playground Start-up's | DUE: Playground Conversion |
-| | In-class activity: Form PETF | DUE: ** Dr Nielon's last day to drop ** |
+| | In-class activity: Form PETF | DUE: **Dr Nielon's last day to drop** |
 | | | READ: Intro to Protocol Stacks |
 | | | READ: Intro to Layer 2 |
 | | | Help Section: Team bank accounts |
 | | | Lab: Team Product Milestone 1 (Contract) | 
 | | | PETF: Addresses and Ports |
-| | | ATTACKING LEVEL 1: Password Cracking |
+| | | ATTACKING LEVEL 1: Eavesdropping |
 | 2/27 - Network Stacks and Ethernet | Slides: 04 Network Stacks | DUE: Team Product Milestone 1 (Contract) |
 | | Slides: 05 Layer 1,2: Ethernet | READ: Intro to technical specifications |
 | | In-class Quiz 1: 7-layer OSI Model | READ: Internet Protocol Specs |
@@ -57,12 +57,13 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Help Section: PRFC |
 | 3/4 - Internet Protocol (v4 and v6) | Slides: 06 Layer 3: IP | READ: TCP Specs |
 | | In-class Quiz 2: IPv4 | |
-| 3/6 - Transmission Control Protocol | Slides: 07 Layer 4: TCP | DUE: Team Product Milestone 3 (PRFC) |
+| 3/6 - Transmission Control Protocol | Slides: 07 Layer 4: TCP | DUE: Team Product Milestone 2 (PRFC) |
 | | In-class Quiz 3: TCP | READ: Intro to Firewalls |
 | | | Lab: Team Product Milestone 3 (Technical functionality 1) |
 | | | Lab: Reliable Transport PRFC |
 | 3/11 - TCP/IP, Firewalls, and Eavesdropping | Slides: 08 Gateways, Firewalls, and Proxies | READ: |
 | | In-class Quiz 4: Firewalls | |
+| | | Attacking Level 2: Password Cracking |
 | 3/13 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies | DUE: Reliable Transport PRFC |
 | | | READ: Crypto Review 1 |
 | | | PETF: Pick PRFC, establish update protocol |
@@ -70,8 +71,9 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Help Section: Inserting a "stack" into playground, logging, debugging |
 | 3/18 - SPRING BREAK | | |
 | 3/20 - SPRING BREAK | | |
-| 3/25 - Cryptography 1 | Slides: 09: Hashing and Symmetric Encryption | READ: Crypto Review 2 |
-| | In-class Quiz 5: Symmetric Encryption | Help Section: VM Access, Class Switch |
+| 3/25 - Cryptography 1 | Slides: 09: Hashing and Symmetric Encryption | DUE: Company Product Milestone 3 (Technical functionality 1) |
+| | In-class Quiz 5: Symmetric Encryption | READ: Crypto Review 2  |
+| | | Help Section: VM Access, Class Switch |
 | 3/27 - Cryptography 2 | Slides: 10: Asymmetric Encryption and Authentication | DUE: Reliable Transport Milestone 1 (handshake) |
 | | In-class Quiz 6: Asymmetric Encryption | READ: the MACSec protocol |
 | | | Lab: Reliable Transport Milestone 2 (Ideal Conditions) |
@@ -80,8 +82,9 @@ Moreover, because so many students do not have a significant engineering backgro
 | 4/3 - IPSec | Slides: 06 Layer 3: IP | DUE: Reliable Transport Milestone 2 |
 | | | READ: Early TLS (and SSL) Design |
 | | | Lab: Reliable Transport Milestone 3 (Error conditions) |
-| 4/8 - TLS through version 1.1 | Slides: 11 TLS | READ: Contemporary TLS Design |
-| | In-class Quiz 8: TLS version 1.0 | |
+| | | ATTACKING LEVEL 2: Session Hijacking |
+| 4/8 - TLS through version 1.1 | Slides: 11 TLS | DUE: Company Product Milestone 4 (Technical functionality 2) |
+| | In-class Quiz 8: TLS version 1.0 | READ: Contemporary TLS Design |
 | 4/10 - TLS versions 1.2/1.3 | Slides: 11 TLS | DUE: Reliable Transport Milestone 3 (Error conditions) |
 | | In-class Quiz 9: TLS versions 1.1 and 1.2 | READ: Intro to Certificates and Verification |
 | | | Lab: Secure PRFC |
@@ -93,12 +96,16 @@ Moreover, because so many students do not have a significant engineering backgro
 | | In-class Quiz 10: Kerberos | |
 | 4/22 - Media Networks: HDMI/HDCP | Slides: 13 Media Networks | DUE: Secure Transport Milestone 1 (Key Exchange and Authentication) |
 | | | READ: Evolving Network Architecture |
+| | | ATTACKING LEVEL 3: MITM |
 | | | Lab: Secure Transport Milestone 2 (Confidentiality) |
-| 4/24 - Zero Trust Networks | Slides: Contemporary Network Architecture | READ: How to Attack a Network |
-| 4/29 - Attacks on Networks | | DUE: Secure Transport Milestone 2|
+| 4/24 - Zero Trust Networks | Slides: 14 Contemporary Network Architecture | DUE: Company Product Milestone 5 (technical functionality 3) |
 | | | READ: Advanced Persistent Threats |
-| | | Attack Level: |
-| 5/1 - Attacks on Networks | | |
+| 4/29 - Attacks on Networks | Slides: 15 Attacking Networks | DUE: Secure Transport Milestone 2|
+| | | READ: Zero Day vulnerabilities |
+| | | Attack Level 4+: ANYTHING GOES! |
+| 5/1 - Attacks on Networks | In-class demonstration of a Zero-day Vulnerability |  |
+| TBD - Final | | DUE: Stealing Bitpoints |
+| | | DUE: Final Exam (teaching video) |
 
 ## Grading and Grading Policies
 
