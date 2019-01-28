@@ -7,9 +7,12 @@
 ***
 
 ## Description
-ISIS: This course focuses on communication security in computer systems and networks. The course is intended to provide students with an introduction to the field of network security. The course covers network security services such as authentication and access control, integrity and confidentiality of data, firewalls and related technologies, Web security and privacy. Course work involves implementing various security techniques. A course project is required.
 
-Instructor: The ISIS description is generic. Here is a more detailed description of what we will cover:
+### From ISIS
+This course focuses on communication security in computer systems and networks. The course is intended to provide students with an introduction to the field of network security. The course covers network security services such as authentication and access control, integrity and confidentiality of data, firewalls and related technologies, Web security and privacy. Course work involves implementing various security techniques. A course project is required.
+
+### From the Instructor
+The ISIS description is generic. Here is a more detailed description of what we will cover:
 
 * Secure network protocols in network stacks
 * Applied cryptography in network communications
