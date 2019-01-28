@@ -24,8 +24,10 @@ Moreover, because so many students do not have a significant engineering backgro
 |---|---|---|
 | 1/28 - Welcome | Slides: 01 Welcome to the Class | READ: [Intro to Python3](Readings#introduction-to-python3) |
 | | | Assignment: [Getting Started](StudentGettingStarted) |
+| | | Help Section: Setting up GitHub |
 | 1/30 - Python3 | In-Class Escape Room Exercises | READ: [Intro to Sockets in Python](Readings#introduction-to-sockets-in-python) |
 | | | Exercise: [Escape Room](Exercise1EscapeRoom) |
+| | | Help Section: Using the auto-grader |
 | 2/4 - Sockets, TCP/IP | Slides: 02 Client-Server Architecture | DUE: Escape Room |
 | | In-Class Sockets Exercises | READ: [Intro to Python3's Asyncio](Readings#introduction-to-asyncio) |
 | | | Exercise: Escape Room with Sockets |
