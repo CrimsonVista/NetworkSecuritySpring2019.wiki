@@ -22,7 +22,7 @@ Moreover, because so many students do not have a significant engineering backgro
 
 | Date and Topic | Classroom | Assignments |
 |---|---|---|
-| 1/28 - Welcome | Slides: 01 Welcome to the Class | [Intro to Python3](Readings) |
+| 1/28 - Welcome | Slides: 01 Welcome to the Class | [Intro to Python3](Readings#Heading2) |
 | 1/30 - Python3 | In-Class Escape Room Exercises | Exercise: Escape Room |
 | | | Read: Intro to Sockets in Python |
 | 2/4 - Sockets, TCP/IP | Slides: 02 Client-Server Architecture | DUE: Escape Room |
