@@ -33,4 +33,4 @@ Report any violations you witness to the instructor.
 ## Further Reading
 You can find more information about university misconduct policies on the web at these sites:
 * [For undergraduates](https://studentaffairs.jhu.edu/policies-guidelines/undergrad-ethics/)
-* For graduate students (Coming Soon)
+* [For graduate students](http://e-catalog.jhu.edu/grad-students/graduate-specific-policies/#misconduct)
