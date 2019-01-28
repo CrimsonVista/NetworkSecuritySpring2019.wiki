@@ -175,4 +175,6 @@ We will also be using GitHub for both distributing class materials, example code
 * Office hours: MW 1300-1500 and by appointment
 
 ## TA
-TBD
+* Karan Dhareshwar
+* Email: karandh@jhu.edu
+* Office hours: TBD
