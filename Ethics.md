@@ -28,6 +28,8 @@ Additionally,
 1. Even within this class, you need to recognize the limits of the attacks you can carry out against other students. The whole point of the PLAYGROUND environment, that we will introduce later, is to provide you an opportunity to safely spar with each other. Do not, under any circumstances, try to attack a classmate outside of the PLAYGROUND environment. It is your responsibility to understand what is permissible. If you have any questions, please ask the instructor for guidance.
 Report any violations you witness to the instructor. 
 
+**Penalties**: Any student found cheating on an assignment will receive a 0 on that assignment. Please note, some assignments are worth a significant portion of your final grade. There is absolutely no mercy for this. You just don't cheat. If you aren't sure if what you're doing is cheating, it's cheating. If you think you'd have to explain to me why it isn't cheating, it's cheating. If you really think you should be allowed to do something, but you have questions, you will come and ask Dr. Nielson. Otherwise, it's cheating. In previous years, we have had students fail exams, assignments, and major lab work for various academic violations. JUST DONT DO IT.
+
 ## Further Reading
 You can find more information about university misconduct policies on the web at these sites:
 * [For undergraduates](https://studentaffairs.jhu.edu/policies-guidelines/undergrad-ethics/)
