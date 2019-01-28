@@ -22,20 +22,20 @@ Moreover, because so many students do not have a significant engineering backgro
 
 | Date and Topic | Classroom | Assignments |
 |---|---|---|
-| 1/28 - Welcome | Slides: 01 Welcome to the Class | [Intro to Python3](Readings#Heading-2) |
-| 1/30 - Python3 | In-Class Escape Room Exercises | Exercise: Escape Room |
-| | | Read: Intro to Sockets in Python |
+| 1/28 - Welcome | Slides: 01 Welcome to the Class | READ: [Intro to Python3](Readings#introduction-to-python3) |
+| 1/30 - Python3 | In-Class Escape Room Exercises | Read: [Intro to Sockets in Python](Readings#introduction-to-sockets-in-python) |
+| | | Exercise: Escape Room |
 | 2/4 - Sockets, TCP/IP | Slides: 02 Client-Server Architecture | DUE: Escape Room |
-| | In-Class Sockets Exercises | READ: Intro to Python3's Asyncio |
+| | In-Class Sockets Exercises | READ: [Intro to Python3's Asyncio](Readings#introduction-to-asyncio) |
 | | | Exercise: Escape Room with Sockets |
 | 2/6 - Asyncio/Protocols | In-class Protocols Exercises | DUE: Escape Room with Sockets |
-| | | READ: Intro to yield and async |
+| | | READ: [Intro to Co-routines](Readings#introduction-to-python-coroutines) |
 | | | Exercise: Escape Room with Asyncio
-| 2/11 - Python's yield and async | In-class yield and async exercises | DUE: Escape room with Asyncio |
-| | | READ: Intro to HTTP |
+| 2/11 - Python Co-routines | In-class yield and async exercises | DUE: Escape room with Asyncio |
+| | | READ: [Intro to HTTP](Readings#introduction-to-http) |
 | | | Exercise: Escape room with asynchronous user input |
 | 2/13 - Intro to HTTP | Slides: 03 The HTTP Protocol | DUE: Escape Room with Asyncio |
-| | In-class HTTP demo | READ: HTTP proxying |
+| | In-class HTTP demo | READ: [HTTP proxying](Readings#http-proxy) |
 | | | Exercise: Basic HTTP server |
 | 2/18 - Serialization | In-class exercises with serialization | READ: Overlay networks, Intro to Playground |
 | 2/20 - Intro to Playground | In-class demo of playground | DUE: Basic HTTP Server |
