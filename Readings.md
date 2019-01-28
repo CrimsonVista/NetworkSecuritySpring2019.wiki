@@ -1,2 +1,5 @@
-# [Heading 1](#heading-1)
+# Heading 1
 hello
+
+# Heading 2
+Hello 2
