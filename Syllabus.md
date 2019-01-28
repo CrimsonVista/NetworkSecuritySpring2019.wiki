@@ -23,7 +23,8 @@ Moreover, because so many students do not have a significant engineering backgro
 | Date and Topic | Classroom | Assignments |
 |---|---|---|
 | 1/28 - Welcome | Slides: 01 Welcome to the Class | READ: [Intro to Python3](Readings#introduction-to-python3) |
-| 1/30 - Python3 | In-Class Escape Room Exercises | Read: [Intro to Sockets in Python](Readings#introduction-to-sockets-in-python) |
+| | | Assignment: [Getting Started](StudentGettingStarted) |
+| 1/30 - Python3 | In-Class Escape Room Exercises | READ: [Intro to Sockets in Python](Readings#introduction-to-sockets-in-python) |
 | | | Exercise: [Escape Room](Exercise1EscapeRoom) |
 | 2/4 - Sockets, TCP/IP | Slides: 02 Client-Server Architecture | DUE: Escape Room |
 | | In-Class Sockets Exercises | READ: [Intro to Python3's Asyncio](Readings#introduction-to-asyncio) |
@@ -160,6 +161,10 @@ A letter grade will be assigned according to this formula:
 There is no assigned textbook for this course. Throughout the course, you will read significant amounts of material from various online sources.
 
 In fact, you should get comfortable learning to use Google, or your favorite search engine, to learn about a topic. _A search engine is considered one of your textbooks._ For some assignments, we will give you specific readings. For others, you will have to learn something by finding your own sources.
+
+Either way, all readings will be linked to this Wiki.
+
+We will also be using GitHub for both distributing class materials, example code, and resources to you and for you to submit your labwork and other assignments to us. Please follow the instructions on your [class GitHub repository](GithubInstructions).
 
 ## Professor
 * Seth James Nielson
