@@ -20,9 +20,85 @@ Moreover, because so many students do not have a significant engineering backgro
 
 ## Schedule
 
-| Date and Topic | Materials | Assignments |
+| Date and Topic | Classroom | Assignments |
 |---|---|---|
-| 1/28 Welcome | Slides: 01 Welcome to the Class | |
+| 1/28 - Welcome | Slides: 01 Welcome to the Class | Read: Intro to Python3 |
+| 1/30 - Python3 | In-Class Escape Room Exercises | Exercise: Escape Room |
+| | | Read: Intro to Sockets in Python |
+| 2/4 - Sockets, TCP/IP | Slides: 02 Client-Server Architecture | DUE: Escape Room |
+| | In-Class Sockets Exercises | READ: Intro to Python3's Asyncio |
+| | | Exercise: Escape Room with Sockets |
+| 2/6 - Asyncio/Protocols | In-class Protocols Exercises | DUE: Escape Room with Sockets |
+| | | READ: Intro to yield and async |
+| | | Exercise: Escape Room with Asyncio
+| 2/11 - Python's yield and async | In-class yield and async exercises | DUE: Escape room with Asyncio |
+| | | READ: Intro to HTTP |
+| | | Exercise: Escape room with asynchronous user input |
+| 2/13 - Intro to HTTP | Slides: 03 The HTTP Protocol | DUE: Escape Room with Asyncio |
+| | In-class HTTP demo | READ: HTTP proxying |
+| | | Exercise: Basic HTTP server |
+| 2/18 - Serialization | In-class exercises with serialization | READ: Overlay networks, Intro to Playground |
+| 2/20 - Intro to Playground | In-class demo of playground | DUE: Basic HTTP Server |
+| | | READ: Playground Bank Docs |
+| | | Exercise: Playground Conversion |
+| | | Help Section: Setting-up Playground |
+| 2/25 - Me Inc | In-class activity: Form Playground Start-up's | DUE: Playground Conversion |
+| | In-class activity: Form PETF | DUE: ** Dr Nielon's last day to drop ** |
+| | | READ: Intro to Protocol Stacks |
+| | | READ: Intro to Layer 2 |
+| | | Help Section: Team bank accounts |
+| | | Lab: Team Product Milestone 1 (Contract) | 
+| | | PETF: Addresses and Ports |
+| | | ATTACKING LEVEL 1: Password Cracking |
+| 2/27 - Network Stacks and Ethernet | Slides: 04 Network Stacks | DUE: Team Product Milestone 1 (Contract) |
+| | Slides: 05 Layer 1,2: Ethernet | READ: Intro to technical specifications |
+| | In-class Quiz 1: 7-layer OSI Model | READ: Internet Protocol Specs |
+| | | Lab: Team Product Milestone 2 (PRFC) |
+| | | Help Section: PRFC |
+| 3/4 - Internet Protocol (v4 and v6) | Slides: 06 Layer 3: IP | READ: TCP Specs |
+| | In-class Quiz 2: IPv4 | |
+| 3/6 - Transmission Control Protocol | Slides: 07 Layer 4: TCP | DUE: Team Product Milestone 3 (PRFC) |
+| | In-class Quiz 3: TCP | READ: Intro to Firewalls |
+| | | Lab: Team Product Milestone 3 (Technical functionality 1) |
+| | | Lab: Reliable Transport PRFC |
+| 3/11 - TCP/IP, Firewalls, and Eavesdropping | Slides: 08 Gateways, Firewalls, and Proxies | READ: |
+| | In-class Quiz 4: Firewalls | |
+| 3/13 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies | DUE: Reliable Transport PRFC |
+| | | READ: Crypto Review 1 |
+| | | PETF: Pick PRFC, establish update protocol |
+| | | Lab: Reliable Transport Milestone 1 (handshake) |
+| | | Help Section: Inserting a "stack" into playground, logging, debugging |
+| 3/18 - SPRING BREAK | | |
+| 3/20 - SPRING BREAK | | |
+| 3/25 - Cryptography 1 | Slides: 09: Hashing and Symmetric Encryption | READ: Crypto Review 2 |
+| | In-class Quiz 5: Symmetric Encryption | Help Section: VM Access, Class Switch |
+| 3/27 - Cryptography 2 | Slides: 10: Asymmetric Encryption and Authentication | DUE: Reliable Transport Milestone 1 (handshake) |
+| | In-class Quiz 6: Asymmetric Encryption | READ: the MACSec protocol |
+| | | Lab: Reliable Transport Milestone 2 (Ideal Conditions) |
+| 4/1 - MACSEC | Slides: 05 Layer 1,2: Ethernet | READ: the IPSec protocol |
+| | In-class Quiz 7: Authentication Protocols | |
+| 4/3 - IPSec | Slides: 06 Layer 3: IP | DUE: Reliable Transport Milestone 2 |
+| | | READ: Early TLS (and SSL) Design |
+| | | Lab: Reliable Transport Milestone 3 (Error conditions) |
+| 4/8 - TLS through version 1.1 | Slides: 11 TLS | READ: Contemporary TLS Design |
+| | In-class Quiz 8: TLS version 1.0 | |
+| 4/10 - TLS versions 1.2/1.3 | Slides: 11 TLS | DUE: Reliable Transport Milestone 3 (Error conditions) |
+| | In-class Quiz 9: TLS versions 1.1 and 1.2 | READ: Intro to Certificates and Verification |
+| | | Lab: Secure PRFC |
+| 4/15 - More Certificates | Slides: 12 Certificates | DUE: Secure PRFC |
+| | | READ: Intro to Kerberos |
+| | | PRFC: Choose Secure PRFC |
+| | | Lab: Secure Transport Milestone 1 (Key Exchange and Authentication) |
+| 4/17 - Kerberos | Slides: 13 Kerberos | READ: A different kind of network: media streaming |
+| | In-class Quiz 10: Kerberos | |
+| 4/22 - Media Networks: HDMI/HDCP | Slides: 13 Media Networks | DUE: Secure Transport Milestone 1 (Key Exchange and Authentication) |
+| | | READ: Evolving Network Architecture |
+| | | Lab: Secure Transport Milestone 2 (Confidentiality) |
+| 4/24 - Zero Trust Networks | Slides: Contemporary Network Architecture | READ: How to Attack a Network |
+| 4/29 - Attacks on Networks | | DUE: Secure Transport Milestone 2|
+| | | READ: Advanced Persistent Threats |
+| | | Attack Level: |
+| 5/1 - Attacks on Networks | | |
 
 ## Grading and Grading Policies
 
@@ -30,25 +106,32 @@ This is going to be a heavy projects class.
 
 Total Points: 1000
 
-* **Lab Work (650)** 
+* **Lab Work (750)** 
 
     * Programming Exercises (150):
         * Escape Room (25)
         * Escape Room with Sockets (25)
         * Escape Room with Asyncio Protocols (25)
+        * Escape room with asynchronous user input (25)
         * Basic Web Server and Proxy (25) 
-        * Yield/Async exercise (25)
         * Playground Conversion (25)
-    * Reliable Delivery Protocol (300):
-        * Milestone 1: Handshake (100)
-        * Milestone 2: Delivery under ideal (no error) conditions (125)
+    * Reliable Delivery Protocol (250):
+        * Milestone 1: Handshake (75)
+        * Milestone 2: Delivery under ideal (no error) conditions (100)
         * Milestone 3: Delivery under error conditions (75)
     * Secure Delivery Protocol (200):
         * Milestone 1: Authentication and Key agreement (100)
         * Milestone 2: Confidentiality (100)
-* Communications (200)
-    * PRFC Reliable (50)
-    * PRFC Secure (150)
+    * Company Product (150):
+        * Milestone 1: Contract (25)
+        * Milestone 2: PRFC (25)
+        * Milestone 3: Technical functionality 1 (25)
+        * Milestone 4: Technical functionality 2 (25)
+        * Milestone 5: Technical functionality 3 (25)
+        * Use by others (25)
+* Communications (100)
+    * PRFC Reliable (30)
+    * PRFC Secure (70)
 * Tests (150)
     * In-class quizzes (100)
     * Final exam (50)
