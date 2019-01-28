@@ -24,7 +24,7 @@ Moreover, because so many students do not have a significant engineering backgro
 |---|---|---|
 | 1/28 - Welcome | Slides: 01 Welcome to the Class | READ: [Intro to Python3](Readings#introduction-to-python3) |
 | 1/30 - Python3 | In-Class Escape Room Exercises | Read: [Intro to Sockets in Python](Readings#introduction-to-sockets-in-python) |
-| | | Exercise: Escape Room |
+| | | Exercise: [Escape Room](Exercise1EscapeRoom) |
 | 2/4 - Sockets, TCP/IP | Slides: 02 Client-Server Architecture | DUE: Escape Room |
 | | In-Class Sockets Exercises | READ: [Intro to Python3's Asyncio](Readings#introduction-to-asyncio) |
 | | | Exercise: Escape Room with Sockets |
@@ -102,7 +102,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | READ: Advanced Persistent Threats |
 | 4/29 - Attacks on Networks | Slides: 15 Attacking Networks | DUE: Secure Transport Milestone 2|
 | | | READ: Zero Day vulnerabilities |
-| | | Attack Level 4+: ANYTHING GOES! |
+| | | ATTACKING LEVEL 4+: ANYTHING GOES! |
 | 5/1 - Attacks on Networks | In-class demonstration of a Zero-day Vulnerability |  |
 | TBD - Final | | DUE: Stealing Bitpoints |
 | | | DUE: Final Exam (teaching video) |
@@ -141,7 +141,7 @@ Total Points: 1000
     * PRFC Secure (70)
 * Tests (150)
     * In-class quizzes (100)
-    * Final exam (50)
+    * [Final exam](FinalExam) (50)
 
 A letter grade will be assigned according to this formula: 
 * 93% and above:  A
