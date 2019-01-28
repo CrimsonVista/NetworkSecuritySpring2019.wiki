@@ -294,6 +294,10 @@ Outputs are:
 
 ## Grading
 
+Again, make sure your assignment is in the right place in your Github repo:
+
+    <your_repository_root>/src/exercises/ex1/escape_room.py
+
 This assignment is meant to be an enjoyable introduction to Python. Primarily, we want to learn about loops, conditional statements, and storing state. If you can't get the whole assignment done, don't despair. The grading is pretty gentle:
 
 * Correct commands logic: 15
