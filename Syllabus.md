@@ -171,6 +171,8 @@ Either way, all readings will be linked to this Wiki.
 
 We will also be using GitHub for both distributing class materials, example code, and resources to you and for you to submit your labwork and other assignments to us. Please follow the instructions on your [class GitHub repository](GithubInstructions).
 
+You will also need to write your source code to work in a *nix style environment. You may, for example, use the Windows Subsystem for Linux, a Linux virtual machine, or so forth. In the past, we've had trouble with Mac's, so *use at your own risk*. It is highly recommended to use [Python virtual environments](https://docs.python.org/3/library/venv.html) for some of the configuration.
+
 ## Professor
 * Seth James Nielson
 * Email: sethjn@cs.jhu.edu
