@@ -176,6 +176,7 @@ You will also need to write your source code to work in a *nix style environment
 ## Professor
 * Seth James Nielson
 * Email: sethjn@cs.jhu.edu
+* GitHub: sethnielson
 * Office: Malone 303, 410-497-7384
 * Office hours: MW 1300-1500 and by appointment
 
