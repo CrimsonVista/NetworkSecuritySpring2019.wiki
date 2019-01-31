@@ -223,7 +223,7 @@ The outputs are as follows:
 | Object | Output |
 | --- | --- |
 | chest (with hairpin) | "You hear a click! It worked!" |
-| chest (with anything else) | "You don't have a unlocker-name" |
+| chest (with anything else) | "You don't have a `<unlocker>`" |
 | chest (after unlocking) | "It's already unlocked." |
 | door (with correct code) | "You hear a click! It worked!" |
 | door (with incorrect code) | "That's not the right code!" |
