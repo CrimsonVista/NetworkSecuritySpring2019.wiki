@@ -184,19 +184,23 @@ A player can get a list of all the item's they've picked up so far. The `Invento
 
     You are carrying <comma-separated list>.
 
-Because there are so few items and they have to be picked up in a certain order, the outputs are easy to describe.
+Because there are so few items and they have to be picked up in a certain order, the outputs are easy to describe. Each of the following items must, by nature of the escape room, be acquired in order.
 
-Before picking up the hammer:
+Before getting the hairpin:
 
-    You are carrying .
+    You are carrying a .
+
+After getting the hairpin but before picking up the hammer:
+
+    You are carrying a hairpin.
 
 After picking up the hammer but before getting the glasses:
 
-    You are carrying a hammer.
+    You are carrying a hairpin, a hammer.
 
 Finally, after getting the glasses:
 
-    You are carrying a hammer, a glasses.
+    You are carrying a hairpin, a hammer, a glasses.
 
 Notice, it's easy to join strings together using the `join` command. For example, we saw already that you could join numbers together with comma's using join.
 
@@ -309,6 +313,7 @@ The correct commands logic means that, if I put in all the right steps, I escape
 * look mirror
 * get hairpin
 * unlock chest with hairpin
+* open chest
 * get hammer from chest
 * look floor
 * pry board with hammer
