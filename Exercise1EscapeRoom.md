@@ -270,7 +270,7 @@ Outputs are as follows:
 | board (with hammer before getting hammer) | "You don't have a hammer." |
 | board (with hammer) | "You use the hammer to pry open the board. It takes some work, but with some blood and sweat, you mange to get it open." |
 | board (already open) | "It's already pried open."
-| board (with anything else) | "You don't have a tool-name" |
+| board (with anything else) | "You don't have a `<tool>`" |
 | hairpin (not yet visible) | "You don't see that." |
 | hammer, glasses (before getting) | "You don't see that." |
 | door, clock, mirror, hairpin, chest, floor, hammer, glasses | "Don't be stupid! That won't work!" |
@@ -289,7 +289,7 @@ Outputs are:
 | glasses (before getting glasses) | "You don't have a glasses." |
 | glasses (after getting them) | "You are now wearing the glasses." |
 | glasses (after wearing them) | "You're already wearing them!" |
-| anything else | "You don't have a object-name." |
+| anything else | "You don't have a `<object>`." |
 
 
 ## Grading
