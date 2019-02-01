@@ -318,6 +318,7 @@ The correct commands logic means that, if I put in all the right steps, I escape
 * look floor
 * pry board with hammer
 * get glasses from board
+* wear glasses
 * look door
 * unlock door with pin-try-1
 * unlock door with pin-try-2
