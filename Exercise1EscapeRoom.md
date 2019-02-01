@@ -264,7 +264,7 @@ Note that, after opening the door, the status should change from "locked" to "es
 
 This specialty instruction is just for prying open the board with the hammer. Thus, the only legal instruction is:
 
-    Pry board with hammer
+    pry board with hammer
 
 Outputs are as follows:
 
