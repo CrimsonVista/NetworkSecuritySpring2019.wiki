@@ -182,7 +182,7 @@ Here are the outputs for getting an object from a container
 
 ### Inventory
 
-A player can get a list of all the item's they've picked up so far. The `Inventory` command takes no parameters. The output is always:
+A player can get a list of all the item's they've picked up so far. The `inventory` command takes no parameters. The output is always:
 
     You are carrying <comma-separated list>.
 
