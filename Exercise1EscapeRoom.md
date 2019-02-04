@@ -298,6 +298,7 @@ Outputs are:
 | glasses (before getting glasses) | "You don't have a glasses." |
 | glasses (after getting them) | "You are now wearing the glasses." |
 | glasses (after wearing them) | "You're already wearing them!" |
+| anything else in inventory | "You can't wear that!" |
 | anything else | "You don't have a `<object>`." |
 
 
