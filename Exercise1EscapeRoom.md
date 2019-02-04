@@ -125,7 +125,9 @@ A few things to note. First, the door should have a random 4-digit code every ti
     code_string = str(code)
     while len(code_string) < 4:
         code_string = '0' + code_string   # prepend zero's (e.g., 0123)
-    comma_digit_list = ", ".join([digit for digit in code_string])
+    digits = list(set([digit for digit in code_string])) # set removes duplicates
+    digits.sort() # even though they're characters, they'll sort in the right order
+    comma_digit_list = ", ".join(digits)
 
 The second note is that, for simplicity, looking at the clock doesn't tell the time. To check the time, calling look without parameters gives the description of the room and the current clock time as shown above.
 
