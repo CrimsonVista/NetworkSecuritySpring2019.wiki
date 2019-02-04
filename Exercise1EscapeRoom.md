@@ -104,7 +104,7 @@ Looking at an object results in the following outputs:
 | Object | Output |
 | --- | --- |
 | door (without glasses) | "The door is strong and highly secured. The door is locked and requires a 4-digit code to open." |
-| door (with glasses) | "The door is strong and highly secured. The door is locked and requires a 4-digit code to open. But now you're wearing these glasses you notice something! There are smudges on the digits <comma-separated digits>." |
+| door (with glasses) | "The door is strong and highly secured. The door is locked and requires a 4-digit code to open. But now you're wearing these glasses you notice something! There are smudges on the digits `<comma-separated digits>`." |
 | mirror (before getting the hairpin) | "You look in the mirror and see yourself... wait, there's a hairpin in your hair. Where did that come from?" |
 | mirror (after getting the hairpin) | "You look in the mirror and see yourself." |
 | chest | "An old chest. It looks worn, but it's still sturdy." |
@@ -229,7 +229,7 @@ The outputs are as follows:
 | Object | Output |
 | --- | --- |
 | chest (with hairpin) | "You hear a click! It worked!" |
-| chest (with anything else) | "You don't have a `<unlocker>`" |
+| chest (with anything else) | "You don't have a `<unlocker>`." |
 | chest (after unlocking) | "It's already unlocked." |
 | door (with correct code) | "You hear a click! It worked!" |
 | door (with incorrect code) | "That's not the right code!" |
@@ -276,7 +276,7 @@ Outputs are as follows:
 | board (with hammer before getting hammer) | "You don't have a hammer." |
 | board (with hammer) | "You use the hammer to pry open the board. It takes some work, but with some blood and sweat, you manage to get it open." |
 | board (already open) | "It's already pried open."
-| board (with anything else) | "You don't have a `<tool>`" |
+| board (with anything else) | "You don't have a `<tool>`." |
 | hairpin (not yet visible) | "You don't see that." |
 | hammer, glasses (before getting) | "You don't see that." |
 | door, clock, mirror, hairpin, chest, floor, hammer, glasses | "Don't be stupid! That won't work!" |
