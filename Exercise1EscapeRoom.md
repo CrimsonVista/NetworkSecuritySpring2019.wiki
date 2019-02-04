@@ -135,8 +135,10 @@ The following outputs are for looking in these containers:
 
 | Container | Output |
 | --- | --- |
+| chest (not open) | "It isn't open!" |
 | chest (with hammer) | "Inside the chest you see: a hammer." |
 | chest (after getting the hammer) | "Inside the chest you see: ." |
+| board (not open) | "Although loose, you can't look in the board until it's pried open." |
 | board (with glasses) | "Inside the board you see: a glasses." |
 | board (after getting the glasses) | "Inside the board you see: ." |
 | anything else | "You can't look in that!" |
