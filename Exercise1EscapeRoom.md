@@ -272,7 +272,7 @@ Outputs are as follows:
 | --- | --- |
 | board (not yet visible) | "You don't see that." |
 | board (with hammer before getting hammer) | "You don't have a hammer." |
-| board (with hammer) | "You use the hammer to pry open the board. It takes some work, but with some blood and sweat, you mange to get it open." |
+| board (with hammer) | "You use the hammer to pry open the board. It takes some work, but with some blood and sweat, you manage to get it open." |
 | board (already open) | "It's already pried open."
 | board (with anything else) | "You don't have a `<tool>`" |
 | hairpin (not yet visible) | "You don't see that." |
