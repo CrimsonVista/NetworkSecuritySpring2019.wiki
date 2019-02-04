@@ -326,6 +326,7 @@ The correct commands logic means that, if I put in all the right steps, I escape
 * unlock door with pin-try-1
 * unlock door with pin-try-2
 * unlock door with pin-try-n
+* open door
 
 Notice, the auto-tester will extract the smudged digits from looking at the door with the glasses and then try combinations until it successfully unlocks.
 
