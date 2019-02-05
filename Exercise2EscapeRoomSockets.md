@@ -10,7 +10,9 @@
 
 This is a very simple assignment. You are going to take your Escape Room from the first assignment and make a client-server version. **You literally should not need to modify your original file at all.**
 
-You are going to create two files. The first, a `escape_room_server.py` is a server that will use your existing escape room code to provide a server version. The following is **pseudo-code**.
+You are going to create two files. The first, a `escape_room_server.py` is a server that will use your existing escape room code to provide a server version. You will need to know how to use sockets and I recommend you get familiar with the documentation found [here](https://docs.python.org/3/library/socket.html).
+
+The following is **pseudo-code**.
 
     from escape_room import EscapeRoom
 
