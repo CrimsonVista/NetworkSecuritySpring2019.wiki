@@ -33,7 +33,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Help Section: Using the auto-grader |
 | 2/4 - Sockets, TCP/IP | Slides: 02 Client-Server Architecture | DUE: Escape Room |
 | | In-Class Sockets Exercises | READ: [Intro to Python3's Asyncio](Readings#introduction-to-asyncio) |
-| | | Exercise: Escape Room with Sockets |
+| | | Exercise: [Escape Room with Sockets](Exercise2EscapeRoom) |
 | 2/6 - Asyncio/Protocols | In-class Protocols Exercises | DUE: Escape Room with Sockets |
 | | | READ: [Intro to Co-routines](Readings#introduction-to-python-coroutines) |
 | | | Exercise: Escape Room with Asyncio
