@@ -2,7 +2,9 @@ When pushing your code to your private GitHub repository, be sure to tag the com
 Here are the steps to tag your commit:
 
 `git add <your_code>.py`<br/>
-`git commit -m "ex1_submission_1"`<br/>
+`git commit -m "ex<number>_submission_1"`<br/>
 `git push`<br/>
 
-If for any reason you decide to make a new change before the deadline, name the new commit "ex1_submission_2".
+Therefore, for this FIRST assingment, it would be "ex1_submission_1".
+
+If for any reason you decide to make a new change before the deadline, name the new commit "ex\<number\>_submission_2".
