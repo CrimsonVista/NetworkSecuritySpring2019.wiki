@@ -183,4 +183,5 @@ You will also need to write your source code to work in a *nix style environment
 ## TA
 * Karan Dhareshwar
 * Email: karandh@jhu.edu
+* GitHub: darthsiroftardis
 * Office hours: TBD
