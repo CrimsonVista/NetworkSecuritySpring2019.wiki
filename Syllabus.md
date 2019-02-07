@@ -36,7 +36,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Exercise: [Escape Room with Sockets](Exercise2EscapeRoomSockets) |
 | 2/6 - Asyncio/Protocols | In-class Protocols Exercises | DUE: Escape Room with Sockets |
 | | | READ: [Intro to Co-routines](Readings#introduction-to-python-coroutines) |
-| | | Exercise: Escape Room with Asyncio
+| | | Exercise: [Escape Room with Asyncio](Exercise3EscapeRoomAsyncio) |
 | 2/11 - Python Co-routines | In-class yield and async exercises | DUE: Escape room with Asyncio |
 | | | READ: [Intro to HTTP](Readings#introduction-to-http) |
 | | | Exercise: Escape room with asynchronous user input |
