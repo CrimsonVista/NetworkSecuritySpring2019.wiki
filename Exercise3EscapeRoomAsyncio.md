@@ -22,8 +22,8 @@ You can still use `input()` to get user input, but it's not the right way to wor
 
 You should have the following files in your GitHub repository.
 
-    <your_repository_root>/src/exercises/ex2/escape_room_server_asyncio.py
-    <your_repository_root>/src/exercises/ex2/escape_room_client_asyncio.py
+    <your_repository_root>/src/exercises/ex3/escape_room_server_asyncio.py
+    <your_repository_root>/src/exercises/ex3/escape_room_client_asyncio.py
 
 As with exercise 2, your server and client should support NO COMMAND LINE parameters (host and port chosen by default). The server may take one parameter for the selected port, and the client may take one parameter for the host and port ("<host>:<port>" or "<port>"), but this is optional just as it was in exercise 2. You will not lose points if you don't have this.
 
