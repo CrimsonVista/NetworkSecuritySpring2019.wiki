@@ -77,15 +77,94 @@ If the file is not found, your response only needs the `Date` and `Server` field
 
 If the file is found, once you've sent the header, there should be a blank line followed by the actual binary data of the file. It's important that you get `Content-Length` right, otherwise the browser won't know how much data to receive.
 
-MORE COMING SOON
+## Detailed Specification
+
+As with the original escape room program, we will use an autograder. You need to name your http server class: `ExampleHttpServer`. This class must inherit from `asyncio.Protocol` and it must correctly use `data_received` to receive http requests and use `transport.write` to send http responses.
+
+Moreover, this class **must** have a constructor that takes the document root as the input. So, your class should look something like this:
+
+    class ExampleHttpServer(asyncio.Protocol):
+        def __init__(self, document_root):
+            # initialization
+
+        def data_received(self, data):
+            # process incoming http requests
+
+And, of course, you will probably want to over-write `connection_made` to save a copy of the transport.
+
+Don't forget to update your factory for this protocol to pass in the document root. Here's an example
+
+    document_root = sys.argv[1] # first command line parameter
+    loop = asyncio.get_event_loop()
+    loop.create_server(lambda: ExampleHttpServer(document_root), HOST, PORT)
+
+As we discussed in class, the data_received needs to recognize when a request ends and begins. It should know what to do if:
+
+* it does not receive the full request in a single `data_received` call
+* if it receives more than one request in a single `data_received` call
+
+As for the requests themselves, you are not required to do anything with the headers for full credit. All you need to do is:
+
+* Ensure that the request-line (the first line) is properly formatted with [method] [uri] http/[version]
+* Check that the HTTP method is GET
+* Check that the version is 1.0 or 1.1
+* Translate the uri to the correct location under document root
+
+Although in real HTTP you would return different error codes for improper formatting, you will return the "404 not found" for errors as well. If version isn't 1.0 or 1.1, return 404 not found. If the method isn't GET, return 404 not found. If you can't find the file, return 404 not found.
+
+If you find the file, your response must look like this:
+
+    HTTP/1.1 200 OK\r\n
+    Date: [the current time as an ascii string]\r\n
+    Server: NetSec Prototype Server 1.0\r\n
+    Last-Modified: [just use the current time]\r\n
+    Content-Length: [content-length of the file]\r\n
+    Connection: close\r\n
+    Content-Type: text/html\r\n
+    \r\n
+    [Content-Length bytes of binary data]
+
+If you do not find the file, or there is an error, your response must look like this:
+
+    HTTP/1.1 404 Not Found
+    Date: [the current time as an ascii string]\r\n
+    Server: NetSec Prototype Server 1.0\r\n
+    \r\n
+
+
 ## Extra Credit
 
-There will be a lot of extra credit for this lab
+There will be a lot of extra credit for this lab. Here are the really easy ones (2 points each)
 
-* Cookies - (coming soon)
-* More Mime Types - (coming soon)
-* coming soon
+* More Mime Types - Use Python's `MimeTypes` module to return the correct type for different types of files based on extension
+* `index.html` - If a URI is a directory, check if an `index.html` file is present. If so, return that instead of not found
+* Last-Modified - Use the `stat` function to return the actual last modified time of the file in the `last modified` response header
+
+The harder one: cookies. Worth a full 25 points (!) Implement the Escape Room in HTML following these requirements:
+
+* If the URI is `/cgi/escape_room`, it will connect to a "virtual" page... you will generate the HTML yourself
+* If the header comes without a `Cookie` field set, start a new escape room, create a cookie, and use the `Set-Cookie` header in the response
+* If the request comes in with a cookie, it should continue the same game.
+* The command and the parameters will be part of a GET query string: `/cgi/escape_room?cmd+word1+word2+...+wordn`
+
+The HTML response should be 404 not found for any error, and other wise a string with the response. The generated page also must have a form that the user enters the next command. You will have to look up how a form translates input into a GET query string.
+
+We will test this one manually, so let us know by email if you get it done and would like to be graded. This should be enough detail to figure out the rest, but alert me if something is wrong or incomplete.
 
 ## Grading
 
-Coming soon
+You need to have the following file in github:
+
+    your_repository_root>/src/exercises/ex5/example_http_server.py
+
+Points will be awarded as follows:
+
+* 10 points for correctly returning an HTML file from the document root directory
+* 5 points for correctly returning an HTML file from subdirectories of the document root
+* 2 points for a 404 error for not finding a file
+* 2 points for a 404 error for requesting a directory (or returning an index.html, if present, and if doing the extra credit)
+* 2 points for a 404 error for the wrong method (i.e., not GET)
+* 2 points for a malformed request
+* 2 points for a request with the wrong version
+
+The extra credit will be awarded as described in the extra credit section. If you think of additional HTTP features that you would like to implement, send me an email and maybe I'll give you extra credit for it anyway.
