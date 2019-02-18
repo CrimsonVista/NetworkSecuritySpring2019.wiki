@@ -73,7 +73,7 @@ After this first line, you need to report associated key-values. If the file is 
 * Connection - the value will always be `close`, which indicates to the client (browser) that you will not keep the connection open
 * Content-Type - this is what type of file is requested as is often known as the MIME type. In real life, it could be `text/plain`, `text/html`, `application/octet-stream` and many others. We will only use HTML files for testing, so you can hard-code this to `text/html`.
 
-If the file is not found, your response only needs the `Date` and `Server` fields.
+If the file is not found, your response only needs the `Date`, `Server`, and `Content-Length` fields. Normally, even a 404 error returns an HTML page with more detailed error information that can be processed by the browser. But for simplicity, you need not return any such page and your `Content-Length` can be zero.
 
 If the file is found, once you've sent the header, there should be a blank line followed by the actual binary data of the file. It's important that you get `Content-Length` right, otherwise the browser won't know how much data to receive.
 
@@ -129,6 +129,7 @@ If you do not find the file, or there is an error, your response must look like 
     HTTP/1.1 404 Not Found
     Date: [the current time as an ascii string]\r\n
     Server: NetSec Prototype Server 1.0\r\n
+    Content-Length: 0\r\n
     \r\n
 
 
@@ -139,6 +140,7 @@ There will be a lot of extra credit for this lab. Here are the really easy ones 
 * More Mime Types - Use Python's `MimeTypes` module to return the correct type for different types of files based on extension
 * `index.html` - If a URI is a directory, check if an `index.html` file is present. If so, return that instead of not found
 * Last-Modified - Use the `stat` function to return the actual last modified time of the file in the `last modified` response header
+* Error 404 page - Return a generated 404 error HTML page. You will need to include a content type and content length headers with appropriate values
 
 The harder one: cookies. Worth a full 25 points (!) Implement the Escape Room in HTML following these requirements:
 
