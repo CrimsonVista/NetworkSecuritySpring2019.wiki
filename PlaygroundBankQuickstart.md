@@ -1,6 +1,6 @@
 This quickstart is intended to get you up and running with playground *quickly*. You won't understand everything, but you will have a working system in a very short amount of time. As you follow the quick start, make mental notes of the things you want to understand better and see if the additional documentation helps you figure it out.
 
-= Playground Quickstart =
+# Playground Quickstart 
 
 Playground is an _overlay_ network. An overlay network is a network that operates on top of another network with its own addressing and semantic schemes. For example, email is an overlay network. It has its own addressing (e.g., `sethjn@cs.jhu.edu`) and its own semantic connections (I'm connected to everyone in my address book). The fact that it _usually_ runs over the IP network is irrelevant. When you're thinking about sending someone an email, do you think about the IP addresses involved? No! Of course not! And the addressing means that your message can get to your contact regardless what system they're using. In fact, email could be delivered without IP addresses at all.
 
@@ -8,7 +8,7 @@ Similarly, we are going to create a Playground network that has its own addressi
 
 The first thing to do is get Playground installed.
 
-== Installing Playground ==
+## Installing Playground 
 
 The current major version of Playground is Playground 3.0 (Playground3). It can be cloned out of github from https://github.com/CrimsonVista/Playground3. You should clone it to your local computer, even though you will typically not need to modify it.
 
@@ -30,7 +30,7 @@ Playground is now installed. There are two major components:
 
 We'll start by configuring some hardware
 
-== Playground Hardware ==
+## Playground Hardware 
 
 All playground networking controls are accessible through the `pnetworking` command. Once you've installed playground, you should have access to this utility. If not, make sure that you're in the right virtual environment (you will need to call `source bin/activate` from the directory you configured... read up on virtual environments if you need more info).
 
@@ -140,7 +140,7 @@ This status tells you that we have a switch running and a vnic connected to it c
 
 As hinted at earlier, there are API's for writing programs that communicate over the Playground network instead of TCP/IP. We won't cover that here. Instead, we have a bank application for you to play with.
 
-== Bank Quickstart ==
+## Bank Quickstart
 
 The Playground Bank is a client/server application with a fair bit of functionality. But with default parameters, it is easy to install, configure, and use.
 
