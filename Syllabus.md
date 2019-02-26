@@ -43,7 +43,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | 2/13 - Intro to HTTP | Slides: 03 The HTTP Protocol | DUE: Escape Room with asynchronous user input |
 | | In-class HTTP demo | READ: [HTTP proxying](Readings#http-proxy) |
 | | | Exercise:[Basic HTTP server](Exercise5BasicHTTPServer) |
-| 2/18 - Serialization | In-class exercises with serialization | READ: [[Overlay networks, Intro to Playground|Playground]] |
+| 2/18 - Serialization | In-class exercises with serialization | READ: [Overlay networks, Intro to Playground](Playground) |
 | 2/20 - Intro to Playground | In-class demo of playground | DUE: Basic HTTP Server |
 | | | READ: Playground Bank Docs |
 | | | Exercise: Playground Conversion |
