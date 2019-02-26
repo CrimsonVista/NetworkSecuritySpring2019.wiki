@@ -140,7 +140,7 @@ This status tells you that we have a switch running and a vnic connected to it c
 
 As hinted at earlier, there are API's for writing programs that communicate over the Playground network instead of TCP/IP. We won't cover that here. Instead, we have a bank application for you to play with.
 
-## Bank Quickstart
+# Bank Quickstart
 
 The Playground Bank is a client/server application with a fair bit of functionality. But with default parameters, it is easy to install, configure, and use.
 
