@@ -146,7 +146,7 @@ The Playground Bank is a client/server application with a fair bit of functional
 
 First, clone the project from GitHub.
 
-    [~/netsec_env] (netsec_env) > git clone https://github.com/BitPoints-Bank-Playground3
+    [~/netsec_env] (netsec_env) > git clone https://github.com/CrimsonVista/BitPoints-Bank-Playground3
 
 Unfortunately, the bank doesn't have much of an "installer" yet. So, for now, you'll have to run it directly out of its source directory.
 
