@@ -17,3 +17,37 @@ HTTP is everywhere of course. HTTP is the protocol your computer is using to rea
 
 # HTTP Proxy
 An HTTP proxy receives an HTTP request at one computer, but forwards it to another. Please read the [Wikipedia article](https://en.wikipedia.org/wiki/HTTP_tunnel) and focus on the "connect" method. You don't need to write the code for the proxy yourself, you can get it out of chapter 7 of the Python Crypto book (link coming soon)
+
+# Protocol Stacks
+
+A protocol stack (and in networking, a network protocol stack) is a group of protocols that work together. Please read the following two articles:
+
+* https://en.wikipedia.org/wiki/Protocol_stack
+* http://ru6.cti.gr/bouras-old/WP_Simoneau_OSIModel.pdf
+
+# Layer2
+
+Layer2 is usually the lowest part of the networking stack that we talk about. Layer 1 is important, but it's more about how the actual radio waves or wire signals are processed. In fact, Ethernet includes some components that are for layer 1. Layer 2 is about how the medium is accessed and used, hence Media Access Control. Please read the following article. It's long, but it's very good.
+
+* https://courses.cs.ut.ee/MTAT.08.033/2017_fall/uploads/Main/4_loeng.pdf 
+
+# Tech Specs
+
+Technical specification tell someone (usually someone _else_) how to implement technology (including software) to meet some objective. Often, _compatibility_ is an explicit objective. If not, it is typically implied.
+
+In this class, you will need to create technical specifications that other students can use to create their modules. For the class to be interoperable, the standards must be clear on how the software should work together.
+
+Here is an RFC about creating RFC's! It's a meta RFC!
+
+* https://www.rfc-editor.org/rfc/pdfrfc/rfc2026.txt.pdf
+
+# IPv4 
+
+IPv4 is the "air" the Internet breathes for much of the world and much of the world's internet history. Europe has made more migration to IPv6 than America, but either way, you start by understanding IPv4 first. We will discuss IPv6 later.
+
+* The initial IPv4 RFC (791): https://tools.ietf.org/html/rfc791
+* Wikipedia's descriptions are good: https://en.wikipedia.org/wiki/IPv4
+
+For the upcoming quiz on IPv4, be sure to know the following:
+
+TODO
