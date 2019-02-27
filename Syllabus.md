@@ -50,18 +50,18 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Help Section: Setting-up Playground |
 | 2/25 - Me Inc | In-class activity: Form Playground Start-up's | DUE: Playground Conversion |
 | | In-class activity: Form PETF | DUE: **Dr Nielon's last day to drop** |
-| | | READ: Intro to Protocol Stacks |
-| | | READ: Intro to Layer 2 |
+| | | READ: [Intro to Protocol Stacks](Readings#ProtocolStacks) |
+| | | READ: [Intro to Layer 2](Readings#Layer2) |
 | | | Help Section: Team bank accounts |
 | | | Lab: Team Product Milestone 1 (Contract) | 
 | | | PETF: Addresses and Ports |
 | | | ATTACKING LEVEL 1: Eavesdropping |
 | 2/27 - Network Stacks and Ethernet | Slides: 04 Network Stacks | DUE: Team Product Milestone 1 (Contract) |
-| | Slides: 05 Layer 1,2: Ethernet | READ: Intro to technical specifications |
-| | In-class Quiz 1: 7-layer OSI Model | READ: Internet Protocol Specs |
+| | Slides: 05 Layer 1,2: Ethernet | READ: [Intro to technical specifications](Readings#TechSpecs) |
+| | In-class Quiz 1: 7-layer OSI Model | READ: [Internet Protocol Specs](Readings#IPv4) |
 | | | Lab: Team Product Milestone 2 (PRFC) |
 | | | Help Section: PRFC |
-| 3/4 - Internet Protocol (v4 and v6) | Slides: 06 Layer 3: IP | READ: TCP Specs |
+| 3/4 - Internet Protocol (v4 and v6) | Slides: 06 Layer 3: IP | READ: [TCP Specs](Readings#TCP) |
 | | In-class Quiz 2: IPv4 | |
 | 3/6 - Transmission Control Protocol | Slides: 07 Layer 4: TCP | DUE: Team Product Milestone 2 (PRFC) |
 | | In-class Quiz 3: TCP | READ: Intro to Firewalls |
