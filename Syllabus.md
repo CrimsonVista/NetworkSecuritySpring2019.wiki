@@ -45,8 +45,8 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Exercise:[Basic HTTP server](Exercise5BasicHTTPServer) |
 | 2/18 - Serialization | In-class exercises with serialization | READ: [Overlay networks, Intro to Playground](Playground) |
 | 2/20 - Intro to Playground | In-class demo of playground | DUE: Basic HTTP Server |
-| | | READ: Playground Bank Docs |
-| | | Exercise: Playground Conversion |
+| | | READ: [Playground Bank Docs](PlaygroundBitpointBank) |
+| | | Exercise: [Playground Conversion](Exercise6PlaygroundConversion) |
 | | | Help Section: Setting-up Playground |
 | 2/25 - Me Inc | In-class activity: Form Playground Start-up's | DUE: Playground Conversion |
 | | In-class activity: Form PETF | DUE: **Dr Nielon's last day to drop** |
