@@ -1,0 +1,1 @@
+Within the Playground3 repository is an [echotest example](https://github.com/CrimsonVista/Playground3/blob/master/src/test/echotest.py)
