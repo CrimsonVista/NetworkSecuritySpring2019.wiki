@@ -21,7 +21,7 @@ Once you have it cloned, you can use pip (a python installation manager) to inst
     [~/netsec_env] (netsec_env) > git clone https://github.com/CrimsonVista/Playground3
     [~/netsec_env] (netsec_env) > pip install -e ./Playground3
  
-Note, some versions of pip have an error about `bdist_wheel`. If you get this error, you may need to install `pip wheel`.
+Note, some versions of pip have an error about `bdist_wheel`. If you get this error, you may need to install `pip install wheel`.
 
 Playground is now installed. There are two major components:
 
