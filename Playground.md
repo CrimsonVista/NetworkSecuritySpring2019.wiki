@@ -13,13 +13,13 @@ Introduction coming soon
 * Switching
 * Multiplexing
 
-= Playground Getting Started =
+# Playground Getting Started
 
 * Initializing a Playground Overlay
 * Playground Addresses
 * Playground PacketType Classes
 * Communicating on the Playground Network
 
-= Playground Applications =
+# Playground Applications 
 
 * The Bitpoint Bank
