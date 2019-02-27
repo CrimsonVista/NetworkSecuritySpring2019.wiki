@@ -144,6 +144,16 @@ As hinted at earlier, there are API's for writing programs that communicate over
 
 The Playground Bank is a client/server application with a fair bit of functionality. But with default parameters, it is easy to install, configure, and use.
 
+Before Cloning, install the required dependencies OUTSIDE the virtual environment.
+    
+    [~/netsec_env] > sudo apt-get install build-essential libssl-dev libffi-dev python-dev
+    
+    [~/netsec_env] > sudo apt install python3-pip
+    
+    [~/netsec_env] > pip3 install cryptography
+
+Reactivate your virtual environment. 
+
 First, clone the project from GitHub.
 
     [~/netsec_env] (netsec_env) > git clone https://github.com/CrimsonVista/BitPoints-Bank-Playground3
