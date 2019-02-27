@@ -23,4 +23,4 @@ Introduction coming soon
 
 # Playground Applications 
 
-* The Bitpoint Bank
+* [[The Bitpoint Bank | PlaygroundBitpointBank ]]
