@@ -259,7 +259,7 @@ Now. Money. Bitpoints. The bank, in its default configuration, was pre-loaded wi
 
     Bank Client [Admin]> account switch VAULT
     Bank Client [Admin]> access set admin1 t VAULT
-    Bank Client [Admin]> transfer account1 100 "This is an example memo."
+    Bank Client [Admin]> account transfer account1 100 "This is an example memo."
 
 When you're done, quit and restart the client logging in as user2. You can either call the configure command to change the client's configuration, or override with the command line `-x` parameter:
 
