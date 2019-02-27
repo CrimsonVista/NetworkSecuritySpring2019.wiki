@@ -58,7 +58,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | ATTACKING LEVEL 1: Eavesdropping |
 | 2/27 - Network Stacks and Ethernet | Slides: 04 Network Stacks | DUE: Team Product Milestone 1 (Contract) |
 | | Slides: 05 Layer 1,2: Ethernet | READ: [Intro to technical specifications](Readings#TechSpecs) |
-| | In-class Quiz 1: 7-layer OSI Model | READ: [Internet Protocol Specs](Readings#IPv4) |
+| | In-class Quiz 1: 7-layer OSI Model | READ: [Internet Protocol (IPv4) Specs](Readings#IPv4) |
 | | | Lab: Team Product Milestone 2 (PRFC) |
 | | | Help Section: PRFC |
 | 3/4 - Internet Protocol (v4 and v6) | Slides: 06 Layer 3: IP | READ: [TCP Specs](Readings#TCP) |
