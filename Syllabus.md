@@ -53,27 +53,27 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | READ: [Intro to Protocol Stacks](Readings#ProtocolStacks) |
 | | | READ: [Intro to Layer 2](Readings#Layer2) |
 | | | Help Section: Team bank accounts |
-| | | Lab: Team Product Milestone 1 (Contract) | 
+| | | Lab0: [Team Product Milestone 1](Lab0Milestone1) (Contract) | 
 | | | PETF: Addresses and Ports |
 | | | ATTACKING LEVEL 1: Eavesdropping |
 | 2/27 - Network Stacks and Ethernet | Slides: 04 Network Stacks | DUE: Team Product Milestone 1 (Contract) |
 | | Slides: 05 Layer 1,2: Ethernet | READ: [Intro to technical specifications](Readings#TechSpecs) |
 | | In-class Quiz 1: 7-layer OSI Model | READ: [Internet Protocol (IPv4) Specs](Readings#IPv4) |
-| | | Lab: Team Product Milestone 2 (PRFC) |
+| | | La0b: [Team Product Milestone 2](Lab0Milestone2) (PRFC) |
 | | | Help Section: PRFC |
 | 3/4 - Internet Protocol (v4 and v6) | Slides: 06 Layer 3: IP | READ: [TCP Specs](Readings#TCP) |
 | | In-class Quiz 2: IPv4 | |
 | 3/6 - Transmission Control Protocol | Slides: 07 Layer 4: TCP | DUE: Team Product Milestone 2 (PRFC) |
 | | In-class Quiz 3: TCP | READ: Intro to Firewalls |
-| | | Lab: Team Product Milestone 3 (Technical functionality 1) |
-| | | Lab: Reliable Transport PRFC |
+| | | Lab 0: [Team Product Milestone 3](Lab0Milestone3) (Technical functionality 1) |
+| | | Lab 1: [Reliable Transport PRFC](Lab1Prfc) |
 | 3/11 - TCP/IP, Firewalls, and Eavesdropping | Slides: 08 Gateways, Firewalls, and Proxies | READ: |
 | | In-class Quiz 4: Firewalls | |
 | | | Attacking Level 2: Password Cracking |
 | 3/13 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies | DUE: Reliable Transport PRFC |
 | | | READ: Crypto Review 1 |
 | | | PETF: Pick PRFC, establish update protocol |
-| | | Lab: Reliable Transport Milestone 1 (handshake) |
+| | | Lab 1: [Reliable Transport Milestone 1](Lab1Milestone1) (handshake) |
 | | | Help Section: Inserting a "stack" into playground, logging, debugging |
 | 3/18 - SPRING BREAK | | |
 | 3/20 - SPRING BREAK | | |
