@@ -50,4 +50,24 @@ IPv4 is the "air" the Internet breathes for much of the world and much of the wo
 
 For the upcoming quiz on IPv4, be sure to know the following:
 
-TODO
+1. Be able to fill in a blank IPv4 Header diagram as found in the RFC
+1. Be able to explain how the header will be configured for a fragmented packet. I will give you a data size and an MTU, and you will need to write down the values for the fragment offset field and the MF flag.
+
+# TCP
+
+TCP provides a "reliable delivery" layer that runs on top of IP. Much of the Internet uses TCP/IP including most HTTP. There are changes in the works for versions of HTTP/2 that run over UDP (an alternative to TCP) that does not provide reliable delivery. But for our purposes, we will stick with TCP.
+
+TCP provides reliable delivery using a transmit-acknowledge protocol with un-acknowledged segments re-transmitted. Please read more about this protocol here:
+
+* The initial RFC 793: https://tools.ietf.org/html/rfc793
+* The Wikipedia description: https://en.wikipedia.org/wiki/Transmission_Control_Protocol
+
+For the in-class quiz, be prepared to:
+
+1. Fill in a blank header schematic as found in the RFC
+1. Explain how the TCP connection establishment handshake works, including sequence numbers and ack numbers
+1. Explain the meaning of:
+    1. Cumulative acknowledgement
+    1. Duplicate cumulative acknowledgement
+    1. Timeout-based retransmission
+    1. Selective acknowledgement 
