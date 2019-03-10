@@ -71,3 +71,22 @@ For the in-class quiz, be prepared to:
     1. Duplicate cumulative acknowledgement
     1. Timeout-based retransmission
     1. Selective acknowledgement 
+
+
+# Intro to Firewalls
+
+For this reading assignment you will learn to use Google Scholar if you are not already familiar with it. Instead of doing a normal google search, go to http://scholar.google.com. This will bring up a normal search bar. Enter "Network Firewall" and hit enter.
+
+You will now see a results screen with some options. On the left hand side you can select a time frame for results. There are pre-selected choices such as "Since 2019", and "Since 2018" which are useful for finding __recent__ papers. But for our class, we want to go back in time. So, use the blank boxes to select papers **before** 2000. That is, on the right most box, enter "2000" and hit enter. Now all of your results should be from before that year.
+
+Also, there are a lot of patents about firewalls, which aren't useful. Also along the left hand side are checkboxes to include patents. Uncheck this box to remove them from your search.
+
+Please read **ONE** article/paper about patents from this set of search results.
+
+ALSO, read the part of the Wikipedia article about firewall history for **first and second** generation firewalls. https://en.wikipedia.org/wiki/Firewall_(computing)
+
+# Advanced Firewalls
+
+From Google scholar to find papers about layer-7 firewalls by searching for papers about "l7 firewall" after 2010. Read one paper about this topic.
+
+Also, read the rest of the wikipedia article about the history of firewalls (specifically, third generation). https://en.wikipedia.org/wiki/Firewall_(computing)
