@@ -67,7 +67,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | | In-class Quiz 3: TCP | READ: [Intro to Firewalls](Readings#Intro-To-Firewalls) |
 | | | Lab 0: [Team Product Milestone 3](Lab0Milestone3) (Technical functionality 1) |
 | | | Lab 1: [Reliable Transport PRFC](Lab1Prfc) |
-| 3/11 - TCP/IP, Firewalls, and Eavesdropping | Slides: 08 Gateways, Firewalls, and Proxies | READ: [L7 Firewalls](Readings#AdvancedFirewalls) |
+| 3/11 - TCP/IP, Firewalls, and Eavesdropping | Slides: 08 Gateways, Firewalls, and Proxies | READ: [L7 Firewalls](Readings#Advanced-Firewalls) |
 | | In-class Quiz 4: Firewalls | |
 | | | Attacking Level 2: Password Cracking |
 | 3/13 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies | DUE: Reliable Transport PRFC |
