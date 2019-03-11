@@ -17,11 +17,11 @@ If you get stuck with these instructions, please ask on Campuswire first. If nob
 Each team has 5 VM's in a contiguous IP range:
 
 * Team Esther (Z. Wang): 192.168.200.211-215
-* Team Nobody (B. Wang): 192.168.200.216-220
+* Team Golden Nuggets (B. Wang): 192.168.200.216-220
 * Team Kronos (S. Lee): 192.168.200.221-225
 * Team Roast My Professor (A. Jadullah): 192.168.200.226-230
-* Team 5: 192.168.200.231-235
-* Team 6: 192.168.200.236-240
+* Team Mewtwo: 192.168.200.231-235
+* Team Captcha: 192.168.200.236-240
 
 There are two accounts on all of these VM's: professor and student. For each group, the password for "student" is different. In other words, the password for the "student" is the same on machines .211 - .215, but different for all other machines. Each team captain should contact me for the password for your team.
 
