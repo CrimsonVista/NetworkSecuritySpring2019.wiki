@@ -71,14 +71,14 @@ Moreover, because so many students do not have a significant engineering backgro
 | | In-class Quiz 4: Firewalls | |
 | | | Attacking Level 2: Password Cracking |
 | 3/13 - Advanced Firewalls and Network Architecture | Slides: 08 Gateways, Firewalls, and Proxies | DUE: Reliable Transport PRFC |
-| | | READ: Crypto Review 1 |
+| | | READ: [Crypto Review 1](Readings#Symmetric-Crypto) |
 | | | PETF: Pick PRFC, establish update protocol |
 | | | Lab 1: [Reliable Transport Milestone 1](Lab1Milestone1) (handshake) |
 | | | Help Section: Inserting a "stack" into playground, logging, debugging |
 | 3/18 - SPRING BREAK | | |
 | 3/20 - SPRING BREAK | | |
 | 3/25 - Cryptography 1 | Slides: 09: Hashing and Symmetric Encryption | DUE: Company Product Milestone 3 (Technical functionality 1) |
-| | In-class Quiz 5: Symmetric Encryption | READ: Crypto Review 2  |
+| | In-class Quiz 5: Symmetric Encryption | READ: [Crypto Review 2](Readings#Asymmetric-Crypto)  |
 | | | Help Section: VM Access, Class Switch |
 | 3/27 - Cryptography 2 | Slides: 10: Asymmetric Encryption and Authentication | DUE: Reliable Transport Milestone 1 (handshake) |
 | | In-class Quiz 6: Asymmetric Encryption | READ: the MACSec protocol |
