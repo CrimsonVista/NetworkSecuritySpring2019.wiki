@@ -6,6 +6,7 @@ Introduction coming soon
 * [[Playground Conversion Quickstart | PlaygroundConverstionQuickstart]]
 * [[Playground Echotest Quickstart | PlaygroundEchotestQuickstart ]]
 * [[Playground Passthrough Stack Quickstart | PlaygroundPassthroughQuickstart ]]
+* [[Playground Logging Quickstart | PlaygroundLoggingQuickstart ]]
 
 # Background Concepts 
 
