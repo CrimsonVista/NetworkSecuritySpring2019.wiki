@@ -25,9 +25,9 @@ The `pimp` directory must be the module as defined in Playground documentation. 
 The stack should be associated with **two** aliases:
 
 1. "pimp"
-1. "pimp_[github name lower case]"
+1. "lab1_[github name lower case]"
 
-So, for example, if your github repo was named `NetworkSecuritySpring2019` your pimp should be selectable under the name "pimp_networksecurityspring2019". Again, refer to the Playground documentation for how to set this up. If you don't understand what this means, it is your responsibility to ask. We will use this for automated grading and we expect it to be correct.
+So, for example, if your github repo was named `NetworkSecuritySpring2019` your pimp should be selectable under the name "lab1_networksecurityspring2019". Again, refer to the Playground documentation for how to set this up. If you don't understand what this means, it is your responsibility to ask. We will use this for automated grading and we expect it to be correct.
 
 Grading for this lab is as follows:
 
