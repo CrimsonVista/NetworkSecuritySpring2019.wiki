@@ -90,3 +90,15 @@ ALSO, read the part of the Wikipedia article about firewall history for **first 
 From Google scholar to find papers about layer-7 firewalls by searching for papers about "l7 firewall" after 2010. Read one paper about this topic.
 
 Also, read the rest of the wikipedia article about the history of firewalls (specifically, third generation). https://en.wikipedia.org/wiki/Firewall_(computing)
+
+# Symmetric Crypto
+
+Search Google to learn about the relatively new CHACHA algorithm. Specifically, what are the benefits of CHACHA over, say, AES.
+
+Also, review the Python cryptography [documentation](https://cryptography.io/en/latest/hazmat/primitives/symmetric-encryption/) about symmetric encryption.
+
+# Asymmetric Crypto
+
+Read the wikipedia page: https://en.wikipedia.org/wiki/Public-key_cryptography
+
+Also, review the Python cryptography [documentation](https://cryptography.io/en/latest/hazmat/primitives/asymmetric/) about asymmetric encryption
