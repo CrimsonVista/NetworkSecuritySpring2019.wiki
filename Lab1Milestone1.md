@@ -16,7 +16,7 @@ If you find an error, a mistake, or any other problem with the PRFC that would p
 
 # Grading
 
-You need to submit a Playground connector module (please refer to the playground documentation about this topic). This module needs to be in your github in the following location:
+You need to submit a Playground connector module (please refer to the [[playground documentation | PlaygroundPassthroughQuickstart ]] about this topic). This module needs to be in your github in the following location:
 
     <team_repository_root>/src/lab1/pimp/
 
