@@ -80,14 +80,14 @@ Moreover, because so many students do not have a significant engineering backgro
 | 3/25 - Cryptography 1 | Slides: 09: Hashing and Symmetric Encryption | DUE: Company Product Milestone 3 (Technical functionality 1) |
 | | In-class Quiz 5: Symmetric Encryption | READ: [Crypto Review 2](Readings#Asymmetric-Crypto)  |
 | | | Help Section: VM Access, Class Switch |
-| 3/27 - Cryptography 2 | Slides: 10: Asymmetric Encryption and Authentication | DUE: [Reliable Transport Milestone 1](Lab1Milestone2) (handshake) |
+| 3/27 - Cryptography 2 | Slides: 10: Asymmetric Encryption and Authentication | DUE: Reliable Transport Milestone 1 (handshake) |
 | | In-class Quiz 6: Asymmetric Encryption | READ: the MACSec protocol |
-| | | Lab: Reliable Transport Milestone 2 (Ideal Conditions) |
+| | | Lab 1: [Reliable Transport Milestone 2](Lab1Milestone2) (Ideal Conditions) |
 | 4/1 - MACSEC | Slides: 05 Layer 1,2: Ethernet | READ: the IPSec protocol |
 | | In-class Quiz 7: Authentication Protocols | |
 | 4/3 - IPSec | Slides: 06 Layer 3: IP | DUE: Reliable Transport Milestone 2 |
 | | | READ: Early TLS (and SSL) Design |
-| | | Lab: [Reliable Transport Milestone 3](Lab1Milestone3) (Error conditions) |
+| | | Lab 1: [Reliable Transport Milestone 3](Lab1Milestone3) (Error conditions) |
 | | | ATTACKING LEVEL 2: Session Hijacking |
 | 4/8 - TLS through version 1.1 | Slides: 11 TLS | DUE: Company Product Milestone 4 (Technical functionality 2) |
 | | In-class Quiz 8: TLS version 1.0 | READ: Contemporary TLS Design |
