@@ -86,11 +86,11 @@ Moreover, because so many students do not have a significant engineering backgro
 | 4/1 - Catch Up Day | Slides: 05 Layer 1,2: Ethernet | READ: [the IPSec protocol](Readings#Ipsec) |
 | |  | |
 | 4/3 - IPSec | Slides: 06 Layer 3: IP | DUE: Reliable Transport Milestone 2 |
-| | In-class Quiz 7: IPSec | READ: [Early TLS (and SSL) Design](Readings#Early-Tls |
+| | In-class Quiz 7: IPSec | READ: [Early TLS (and SSL) Design](Readings#Early-Tls) |
 | | | Lab 1: [Reliable Transport Milestone 3](Lab1Milestone3) (Error conditions) |
 | | | ATTACKING LEVEL 2: Session Hijacking |
 | 4/8 - TLS through version 1.1 | Slides: 11 TLS | DUE: Company Product Milestone 4 (Technical functionality 2) |
-| | In-class Quiz 8: TLS version 1.0 | READ: [Contemporary TLS Design](Readings#Contemporary-Tls |
+| | In-class Quiz 8: TLS version 1.0 | READ: [Contemporary TLS Design](Readings#Contemporary-Tls) |
 | 4/10 - TLS versions 1.2/1.3 | Slides: 11 TLS | DUE: Reliable Transport Milestone 3 (Error conditions) |
 | | In-class Quiz 9: TLS versions 1.1 and 1.2 | READ: Intro to Certificates and Verification |
 | | | Lab: Secure PRFC |
