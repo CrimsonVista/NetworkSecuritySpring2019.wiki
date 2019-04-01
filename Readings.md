@@ -102,3 +102,32 @@ Also, review the Python cryptography [documentation](https://cryptography.io/en/
 Read the wikipedia page: https://en.wikipedia.org/wiki/Public-key_cryptography
 
 Also, review the Python cryptography [documentation](https://cryptography.io/en/latest/hazmat/primitives/asymmetric/) about asymmetric encryption
+
+# Ipsec
+
+IPSec is an authentication and encryption system for IPv4 and IPv6. In fact, IPSec was originally designed for IPv6 and was back ported. There's too much to learn in a single day's lecture, but here are some key readings:
+
+Read this Cisco overview of IPSec here: https://www.cisco.com/c/en/us/td/docs/routers/asr920/configuration/guide/sec_vpn/sec-ipsec-xe-3s-book-920/overview_of_ipsec.pdf
+
+Measurement of improvement of IKEv2 over IKEv1 in simulation: https://waset.org/publications/11377/ikev1-and-ikev2-a-quantitative-analyses
+
+# Early Tls
+
+TLS (Transport Layer Security) was originally SSL (Secure Socket Layer). In API's, it is still called SSL (and OpenSSL is obviously still called OpenSSL). The first version was never published. SSLv2 was published by Netscaped, followed by SSLv3 which was converted with few modifications to TLS1.0.
+
+Please read the original: https://www-archive.mozilla.org/projects/security/pki/nss/ssl/draft02.html
+
+Please read the RFC for TLS 1.0: https://www.ietf.org/rfc/rfc2246.txt
+
+Please read through page 15: https://www.sans.org/reading-room/whitepapers/authentication/ssl-tls-hood-34297
+
+# Contemporary Tls
+
+TLS 1.0 should not be used, nor should SSL v3 or any earlier version. They are broken! There was also a brief TLS 1.1 version, but almost nobody used it. 
+
+Recommended for today's use are TLS versions 1.2 and 1.3. Most of the differences are in the handshake.
+
+Read about the TLS 1.2 handshake: https://tlseminar.github.io/first-few-milliseconds/
+
+Read about TLS 1.3: https://blog.cloudflare.com/rfc-8446-aka-tls-1-3/
+
