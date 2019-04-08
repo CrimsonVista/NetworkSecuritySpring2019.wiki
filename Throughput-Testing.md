@@ -19,3 +19,6 @@ You can also use this to test interoperability with another groups implementatio
 Please note, you can register the same connector under multiple names. So, after installing your friend's module under .playground/connectors, you could edit their init.py file and add a new line with an additional setConnector() call. This allows you to have modules that don't have collisions in the namespace.
 
 The ThroughputTester has a debug line that has been commented out. If you're getting a lot of failures, you can turn this on. It will report if packets are having trouble being deserialized, which typically indicates that your PIMP layer is passing up the wrong data in data_received.
+
+Find the tester under: 
+`test/samples/blackbox_tests`
