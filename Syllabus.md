@@ -79,21 +79,24 @@ Moreover, because so many students do not have a significant engineering backgro
 | 3/20 - SPRING BREAK | | |
 | 3/25 - Cryptography 1 | Slides: 09: Hashing and Symmetric Encryption | DUE: Company Product Milestone 3 (Technical functionality 1) |
 | | In-class Quiz 5: Symmetric Encryption | READ: [Crypto Review 2](Readings#Asymmetric-Crypto)  |
+| | | Lab 0: [Team Product Milestone 4](Lab0Milestone4) (Technical functionality 2) |
 | | | Help Section: VM Access, Class Switch |
 | 3/27 - Cryptography 2 | Slides: 10: Asymmetric Encryption and Authentication | DUE: Reliable Transport Milestone 1 (handshake) |
 | | In-class Quiz 6: Asymmetric Encryption | READ: the MACSec protocol [CANCELED] |
 | | | Lab 1: [Reliable Transport Milestone 2](Lab1Milestone2) (Ideal Conditions) |
 | 4/1 - Catch Up Day | Slides: 05 Layer 1,2: Ethernet | READ: [the IPSec protocol](Readings#Ipsec) |
-| |  | |
+| | | |
 | 4/3 - IPSec | Slides: 06 Layer 3: IP | DUE: Reliable Transport Milestone 2 |
 | | In-class Quiz 7: IPSec | READ: [Early TLS (and SSL) Design](Readings#Early-Tls) |
 | | | Lab 1: [Reliable Transport Milestone 3](Lab1Milestone3) (Error conditions) |
 | | | ATTACKING LEVEL 2: Session Hijacking |
-| 4/8 - TLS through version 1.1 | Slides: 11 TLS | DUE: Company Product Milestone 4 (Technical functionality 2) |
+| 4/8 - TLS through version 1.1 | Slides: 11 TLS | [DELAYED to 4/13]: Company Product Milestone 4 (Technical functionality 2) |
 | | In-class Quiz 8: TLS version 1.0 | READ: [Contemporary TLS Design](Readings#Contemporary-Tls) |
-| 4/10 - TLS versions 1.2/1.3 | Slides: 11 TLS | DUE: Reliable Transport Milestone 3 (Error conditions) |
+| 4/10 - TLS versions 1.2/1.3 | Slides: 11 TLS | [DELAYED to 4/13]: Reliable Transport Milestone 3 (Error conditions) |
 | | In-class Quiz 9: TLS versions 1.1 and 1.2 | READ: Intro to Certificates and Verification |
 | | | Lab: Secure PRFC |
+| 4/13 - Extended Due Date | NO CLASS (obviously) | New Due Date: Reliable Transport Milestone 3 |
+| | New Due Date: Company Product Milestone 4 (Technical functionality 2) |
 | 4/15 - More Certificates | Slides: 12 Certificates | DUE: Secure PRFC |
 | | | READ: Intro to Kerberos |
 | | | PRFC: Choose Secure PRFC |
