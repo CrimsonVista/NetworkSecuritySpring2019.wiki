@@ -20,3 +20,14 @@ By using the query utility you can see the error rate that has been set. The def
 You may wish to test with a higher error rate and can set a new error rate by doing the following:
     
     pnetworking query bad_sw1 set-error-rate 2 102400
+
+
+## Using raw_echotest
+You can use raw_echotest to test your implementation of PIMP. As discussed in class with the default rate that is set in an unreliable switch is 1 in 102400. You can run your raw_echotest like follows
+
+    python raw_echotest server --stack pimp
+    python raw_echotest localhost --count 102400 --stack pimp
+
+This will test your implementation by sending an echo packet using the PIMP layer and close the client once the echo message has been received. If your implementation is handling errors correctly then there should be no errors. 
+
+Keep in mind that this is a utility to check your implementation.
