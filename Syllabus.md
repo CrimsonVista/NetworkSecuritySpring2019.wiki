@@ -97,15 +97,14 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Lab: Secure PRFC |
 | 4/13 - Extended Due Date | NO CLASS (obviously) | New Due Date: Reliable Transport Milestone 3 |
 | | New Due Date: Company Product Milestone 4 (Technical functionality 2) |
-| 4/15 - More Certificates | Slides: 12 Certificates | DUE: Secure PRFC |
-| | | READ: Intro to Kerberos |
-| | | PRFC: Choose Secure PRFC |
-| | | Lab: Secure Transport Milestone 1 (Key Exchange and Authentication) |
-| 4/17 - Kerberos | Slides: 13 Kerberos | READ: A different kind of network: media streaming |
-| | In-class Quiz 10: Kerberos | |
-| 4/22 - Media Networks: HDMI/HDCP | Slides: 13 Media Networks | DUE: Secure Transport Milestone 1 (Key Exchange and Authentication) |
-| | | READ: Evolving Network Architecture |
-| | | ATTACKING LEVEL 3: MITM |
+| 4/15 - Kerberos | Slides: 13 Kerberos | [DELAYED to 4/15] DUE: Secure PRFC |
+| | | [CANCELED] READ: Intro to Kerberos |
+| | | [DELAYED to 4/15] PRFC: Choose Secure PRFC |
+| | | [DELAYED to 4/15] Lab 2: Secure Transport Milestone 1 (Key Exchange and Authentication) |
+| 4/17 - Catch UP |  | DUE: Secure PRFC |
+| |  | PETF: Choose Secure PRFC |
+| |  | START Lab 2: Secure Transport Milestone 1 (Key Exchange and Authentication) |
+| 4/22 - Certificates | Slides: 12 Certificates | DUE: Secure Transport Milestone 1 (Key Exchange and Authentication) |
 | | | Lab: Secure Transport Milestone 2 (Confidentiality) |
 | 4/24 - Zero Trust Networks | Slides: 14 Contemporary Network Architecture | DUE: Company Product Milestone 5 (technical functionality 3) |
 | | | READ: Advanced Persistent Threats |
@@ -114,7 +113,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | ATTACKING LEVEL 4+: ANYTHING GOES! |
 | 5/1 - Attacks on Networks | In-class demonstration of a Zero-day Vulnerability |  |
 | TBD - Final | | DUE: Stealing Bitpoints |
-| | | DUE: Final Exam (teaching video) |
+| | | DUE: Final Exam Report |
 
 ## Grading and Grading Policies
 
