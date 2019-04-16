@@ -94,7 +94,7 @@ Moreover, because so many students do not have a significant engineering backgro
 | | In-class Quiz 8: TLS version 1.0 | READ: [Contemporary TLS Design](Readings#Contemporary-Tls) |
 | 4/10 - TLS versions 1.2/1.3 | Slides: 11 TLS | [DELAYED to 4/13]: Reliable Transport Milestone 3 (Error conditions) |
 | | In-class Quiz 9: TLS versions 1.1 and 1.2 | READ: Intro to Certificates and Verification |
-| | | Lab: Secure PRFC |
+| | | [Lab 2: Secure PRFC](Lab2Prfc) |
 | 4/13 - Extended Due Date | NO CLASS (obviously) | New Due Date: Reliable Transport Milestone 3 |
 | | New Due Date: Company Product Milestone 4 (Technical functionality 2) |
 | 4/15 - Kerberos | Slides: 13 Kerberos | [DELAYED to 4/15] DUE: Secure PRFC |
