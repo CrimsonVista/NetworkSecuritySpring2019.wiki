@@ -103,14 +103,14 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | [DELAYED to 4/15] Lab 2: Secure Transport Milestone 1 (Key Exchange and Authentication) |
 | 4/17 - Catch UP |  | DUE: Secure PRFC |
 | |  | PETF: Choose Secure PRFC |
-| |  | START Lab 2: Secure Transport Milestone 1 (Key Exchange and Authentication) |
+| |  | START [Lab 2: Secure Transport Milestone 1 (Key Exchange and Authentication)](Lab2Milestone1) |
 | 4/22 - Certificates | Slides: 12 Certificates | DUE: Secure Transport Milestone 1 (Key Exchange and Authentication) |
-| | | Lab: Secure Transport Milestone 2 (Confidentiality) |
+| | | START [Secure Transport Milestone 2 (Confidentiality)](Lab2Milestone2) |
 | 4/24 - Zero Trust Networks | Slides: 14 Contemporary Network Architecture | DUE: Company Product Milestone 5 (technical functionality 3) |
 | | | READ: Advanced Persistent Threats |
-| 4/29 - Lab Day | | DUE: Secure Transport Milestone 2|
+| 4/29 - Lab Day | | POSTPONED: Secure Transport Milestone 2|
 | | | ATTACKING LEVEL 4+: ANYTHING GOES! |
-| 5/1 - Lab Day |  | DUE: All Lab Work |
+| 5/1 - Lab Day |  | DUE: All Lab Work for labs 0, 1, and 2 |
 | TBD - Final | | DUE: Stealing Bitpoints |
 | | | DUE: Final Exam Report |
 
