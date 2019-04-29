@@ -108,10 +108,9 @@ Moreover, because so many students do not have a significant engineering backgro
 | | | Lab: Secure Transport Milestone 2 (Confidentiality) |
 | 4/24 - Zero Trust Networks | Slides: 14 Contemporary Network Architecture | DUE: Company Product Milestone 5 (technical functionality 3) |
 | | | READ: Advanced Persistent Threats |
-| 4/29 - Attacks on Networks | Slides: 15 Attacking Networks | DUE: Secure Transport Milestone 2|
-| | | READ: Zero Day vulnerabilities |
+| 4/29 - Lab Day | | DUE: Secure Transport Milestone 2|
 | | | ATTACKING LEVEL 4+: ANYTHING GOES! |
-| 5/1 - Attacks on Networks | In-class demonstration of a Zero-day Vulnerability |  |
+| 5/1 - Lab Day |  | DUE: All Lab Work |
 | TBD - Final | | DUE: Stealing Bitpoints |
 | | | DUE: Final Exam Report |
 
