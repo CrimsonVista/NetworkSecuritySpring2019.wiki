@@ -36,7 +36,38 @@ Make sure to use the Python cryptography module. Refer to the documentation page
 
 # Grading
 
-You do not need to make a separate submission. Please update the github with the module you previously submitted for the first milestone. 
+You need to submit a Playground connector module (please refer to the playground documentation about this topic). This module needs to be in your github in the following location:
+
+<team_repository_root>/src/lab2/pls_roast/
+
+The pls_roast directory must be the module as defined in Playground documentation. That is, the pls_roast directory must be able to be copied (or sym-linked) into the .playground/connectors directory.
+
+The stack should be associated with two aliases:
+
+"pls_roast"
+"lab2_[github name lower case]"
+
+Also, and this is **important**, your pls_roast layer must be built on top of pimp. The way to do that is to pull out the connector and build your stacking factory on top of it. Here's the sample code:
+
+    import playground
+    from .protocol import PLSRoastClient, PLSRoastServer
+    from playground.network.common import StackingProtocolFactory
+    
+    pimpConnector = playground.getConnector("pimp")
+    pimpClientType = pimpConnector.getClientStackFactory()
+    pimpServerType = pimpConnector.getServerStackFactory()
+
+    PlsClientFactory = StackingProtocolFactory.CreateFactoryType(pimpClientType, PLSRoastClient)
+    PlsServerFactory = StackingProtocolFactory.CreateFactoryType(pimpServerType, PLSRoastServer)
+
+    plsConnector = playground.Connector(protocolStack=(
+        PlsClientFactory(),
+        PlsServerFactory()))
+    playground.setConnector("pls_roast", plsConnector)
+
+Notice that the `CreateFactoryType` takes a series of protocol factories. The lowest protocol factory is first. So in this example, when the factory goes to create a stack, it will first create a pimp protocol, then a pls roast protocol, and tie them together. By using the `getConnector`, your layer will pull pimp independently from the connectors directory without having to know where the module is directly.
+
+This also makes it easier when I plug your code into my test framework.
 
 Grading for this lab is as follows:
 
