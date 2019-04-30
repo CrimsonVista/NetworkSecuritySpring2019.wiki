@@ -58,11 +58,11 @@ For revocation, you need to provide another function in your `cert_factory` modu
 
 # Grading
 
-You should have the following files checked into your github:
+You should already have a pls_roast module in your github. Make sure to add the `cert_factory.py` file directly into this module:
 
-    <github repo>/src/lab2/__init__.py
-                          /protocol.py
-                          /cert_factory.py
+    <github repo>/src/lab2/pls_roast/cert_factory.py
+
+When I check out your code, I will actually replace your `cert_factory.py` with my own, but I need yours in case something goes wrong and I need to see what you did wrong.
 
 Grading for this lab is as follows:
 
