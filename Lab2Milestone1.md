@@ -30,6 +30,10 @@ You can test your layer using application layer protocols such as echotest. But 
 
 If you find an error, a mistake, or any other problem with the PRFC that would prevent you from completing the assignment, alert the PETF and include a proposed fix to the document. Assuming that the error is real (i.e., you didn't miss something) and your fix solves the problem, they will update the PRFC with your edits.
 
+# Cryptography
+
+Make sure to use the Python cryptography module. Refer to the documentation page for how to use RSA encryption, AES GCM encryption, etc.
+
 # Grading
 
 You do not need to make a separate submission. Please update the github with the module you previously submitted for the first milestone. 
@@ -37,4 +41,10 @@ You do not need to make a separate submission. Please update the github with the
 Grading for this lab is as follows:
 
 * 50 points for correctly completing the handshake when everything is correct
-* 50 points for checking errors of unexpected packets, bad encryption, etc. 
+* 50 points for correctly aborting on error:
+   * Unexpected packet type (e.g., expected "Finished" but got "Data")
+   * No certificate
+   * Random number of incorrect size
+   * Incorrect RSA encryption
+   * Incorrect Pre-Master Secret return value from server
+ 
