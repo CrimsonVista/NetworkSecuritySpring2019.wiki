@@ -1,6 +1,6 @@
 # Moving to unreliable environment
 ## Introduction
-In so far, as you have been using playground, you have been working in a sterile environment without any errors. This means, that all the packets that your PIMP layer sends using the playground wire protocol are being received correctly on the opposite side without errors. However, from now on you will start testing your implementations in a situation where the playground wire protocol will provide no guarantee whether packets are being delivered reliably, and your PIMP layer will have to ensure that packets are being sent reliably.
+In so far, as you have been using playground, you have been working in a sterile environment without any errors. This means, that all the packets that your POOP layer sends using the playground wire protocol are being received correctly on the opposite side without errors. However, from now on you will start testing your implementations in a situation where the playground wire protocol will provide no guarantee whether packets are being delivered reliably, and your POOP layer will have to ensure that packets are being sent reliably.
 
 ## Turning on the unreliable switch.
 Note: Moving forward, it is essential you are using the updated Playground environment as recent changes to it make it such that it is not backwards compatible. Please ensure that you are running the latest version of Playground.
@@ -23,11 +23,11 @@ You may wish to test with a higher error rate and can set a new error rate by do
 
 
 ## Using raw_echotest
-You can use raw_echotest to test your implementation of PIMP. As discussed in class with the default rate that is set in an unreliable switch is 1 in 102400. You can run your raw_echotest like follows
+You can use raw_echotest to test your implementation of POOP. As discussed in class with the default rate that is set in an unreliable switch is 1 in 102400. You can run your raw_echotest like follows
 
-    python raw_echotest server --stack pimp
-    python raw_echotest localhost --count 102400 --stack pimp
+    python raw_echotest server --stack poop
+    python raw_echotest localhost --count 102400 --stack poop
 
-This will test your implementation by sending an echo packet using the PIMP layer and close the client once the echo message has been received. If your implementation is handling errors correctly then there should be no errors. 
+This will test your implementation by sending an echo packet using the POOP layer and close the client once the echo message has been received. If your implementation is handling errors correctly then there should be no errors. 
 
 Keep in mind that this is a utility to check your implementation.
